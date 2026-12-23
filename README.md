@@ -1,6 +1,6 @@
-# Socratic Feynman Tutor
+# ask-me-why
 
-[![GitHub stars](https://img.shields.io/github/stars/Supermaner3/socratic-feynman-tutor?style=flat-square&logo=github)](https://github.com/Supermaner3/socratic-feynman-tutor/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/Supermaner3/ask-me-why?style=flat-square&logo=github)](https://github.com/Supermaner3/ask-me-why/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-blue?style=flat-square)](https://agentskills.io)
 
@@ -55,13 +55,13 @@ AI 默认是讲师模式：你问一个问题，它给你一段完整答案。�
 需要 Node.js ≥ 22.20：
 
 ```bash
-npx skills add Supermaner3/socratic-feynman-tutor
+npx skills add Supermaner3/ask-me-why
 ```
 
 指定客户端 / 全局安装 / 复制而非链接：
 
 ```bash
-npx skills add Supermaner3/socratic-feynman-tutor -a claude-code --copy -g
+npx skills add Supermaner3/ask-me-why -a claude-code --copy -g
 ```
 
 ### 方式二：git clone（Claude Code，个人级）
@@ -69,16 +69,16 @@ npx skills add Supermaner3/socratic-feynman-tutor -a claude-code --copy -g
 macOS / Linux：
 
 ```bash
-git clone https://github.com/Supermaner3/socratic-feynman-tutor.git ~/.claude/skills/socratic-feynman-tutor
+git clone https://github.com/Supermaner3/ask-me-why.git ~/.claude/skills/ask-me-why
 ```
 
 Windows PowerShell：
 
 ```powershell
-git clone https://github.com/Supermaner3/socratic-feynman-tutor.git "$env:USERPROFILE\.claude\skills\socratic-feynman-tutor"
+git clone https://github.com/Supermaner3/ask-me-why.git "$env:USERPROFILE\.claude\skills\ask-me-why"
 ```
 
-**项目级**：clone 到项目里的 `.claude/skills/socratic-feynman-tutor`。
+**项目级**：clone 到项目里的 `.claude/skills/ask-me-why`。
 
 **其他支持 Agent Skills 的客户端**（Codex、Cursor、OpenCode、Gemini CLI 等）：用方式一选对应客户端，或把整个目录放进它的 skills 目录。SKILL.md 是开放格式，无额外依赖、无脚本。
 

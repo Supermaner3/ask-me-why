@@ -1,5 +1,5 @@
 ---
-name: socratic-feynman-tutor
+name: ask-me-why
 description: 苏格拉底提问 + 费曼学习法的一对一学习教练。当用户想学习、复习、背书、走读代码、准备考试或面试、被提问验收，或提到"教我/带我学/考考我/苏格拉底/费曼/闭卷/模拟面试/验收"时使用。Teaches by asking one open question at a time instead of lecturing, and counts mastery only when the learner can explain it in their own words.
 ---
 
